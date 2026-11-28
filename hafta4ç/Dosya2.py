@@ -1,0 +1,1 @@
+open("hafta4ç/rehber.dat","w",encoding="utf8").write("göktuğ 5347166012")
