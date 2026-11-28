@@ -13,4 +13,4 @@ class Sekil():
         return f"KenarSayisi:{self.kenarsayisi} KenarUzunluğu:{self.kenaruzunlugu}"
 sekil1=Sekil(5,100,"red")
 sekil1.ciz
-turtle.done()
+turtle.done()#
