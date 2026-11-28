@@ -1,0 +1,11 @@
+dosya=open("hafta4ç/rehber2.dat","a",encoding="utf8")
+ad=input("kaydedilecek ad:")
+nu=input("kaydedilecek numara:")
+dosya.write(f"{ad.lower()}-{nu}\n")
+okunan=dosya.readlines()
+print("Adı Soyadı\tTelefonu")
+print("═══════════════════════════")
+for kayit in okunan:
+    temizk = kayit.strip() 
+    parcalis = temizk.split("-")
+    print(parcalis[0],"\t",parcalis[1])
